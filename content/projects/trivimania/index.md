@@ -2,7 +2,7 @@
 date: '2025-10-02T00:55:46Z'
 title: 'Trivimania'
 params:
-  url: "https://trivimania.fun/"
+  url: "https://trivimania.fly.dev/"
 tags:
   - elixir
   - phoenix

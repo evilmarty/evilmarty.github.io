@@ -15,7 +15,7 @@
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
     "@tailwindcss/typography": "^0.5.20",
-    "autoprefixer": "^10.6.2",
+    "autoprefixer": "^10.7.1",
     "daisyui": "^5.7.50",
     "postcss": "^8.5.34",
     "sharp": "^0.35.5",

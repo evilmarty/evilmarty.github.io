@@ -19,6 +19,6 @@
     "daisyui": "^5.7.50",
     "postcss": "^8.5.32",
     "sharp": "^0.35.5",
-    "tailwindcss": "^4.3.2"
+    "tailwindcss": "^4.3.5"
   }
 }

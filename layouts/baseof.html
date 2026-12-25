@@ -14,11 +14,11 @@
 
 <body class="min-h-screen bg-base-200 flex flex-col">
   {{- block "header" . -}}
-  <header class="navbar lg:relative">
+  <header class="navbar">
     <div class="container max-w-2xl flex flex-row flex-grow mx-auto items-center p-4">
       <div class="flex-1 flex">
         {{- with resources.Get "images/logo.svg" -}}
-        <a href="/" class="text-xl group lg:absolute lg:left-6 lg:top-6">
+        <a href="/" class="text-xl group lg:fixed lg:left-6 lg:top-6 lg:z-10">
           <img alt="{{ $.Site.Title }}" src="{{ .RelPermalink }}"
             class="h-8 w-auto lg:size-32 xl:size-50 lg:max-w-none lg:shadow-2xl transition-transform group-hover:scale-110">
         </a>

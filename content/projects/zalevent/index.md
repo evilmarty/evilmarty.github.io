@@ -2,7 +2,7 @@
 date: '2023-01-16T22:03:34Z'
 title: 'Zalevent'
 params:
-  url: "https://zalevent.com/"
+  url: "https://zalevent.fly.dev/"
 tags:
   - elixir
   - phoenix

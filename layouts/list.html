@@ -1,6 +1,8 @@
 {{- define "main" -}}
+{{- if ne .Kind "section" -}}
 <h1 class="text-4xl font-bold mb-4">{{ .Title }}</h1>
 {{ .Content }}
+{{- end -}}
 <section class="space-y-6">
   {{- range $i, $page := .Pages -}}
   {{- if ne $i 0 -}}
